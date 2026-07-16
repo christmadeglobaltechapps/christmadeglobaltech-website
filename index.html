@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmade Globaltech - Complete Digital Solutions</title>
+<meta name="description" content="Professional website building, app development, and complete online presence solutions for businesses, churches, schools, and organizations.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { line-height: 1.6; color: #333; }
+  
+  /* Header */
+  header { background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; }
+  .logo { font-size: 1.5rem; font-weight: bold; }
+  .logo span { color: #ffc107; }
+  nav ul { display: flex; list-style: none; gap: 2rem; }
+  nav a { color: white; text-decoration: none; transition: opacity 0.3s; }
+  nav a:hover { opacity: 0.8; color: #ffc107; }
+  
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #1a237e, #0d47a1, #1976d2); color: white; padding: 6rem 2rem; text-align: center; }
+  .hero h1 { font-size: 3.2rem; margin-bottom: 1rem; }
+  .hero .tagline { font-size: 1.5rem; margin-bottom: 1rem; color: #ffc107; font-weight: 600; }
+  .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto; opacity: 0.95; }
+  .btn { display: inline-block; background: #ffc107; color: #1a237e; padding: 1rem 2.5rem; text-decoration: none; border-radius: 50px; font-weight: bold; transition: all 0.3s; margin: 0.5rem; }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+  .btn-outline { background: transparent; color: white; border: 2px solid white; }
+  .btn-outline:hover { background: white; color: #1a237e; }
+  
+  /* Sections */
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1200px; margin: auto; }
+  section h2 { text-align: center; font-size: 2.5rem; margin-bottom: 1rem; color: #1a237e; }
+  .section-subtitle { text-align: center; color: #666; margin-bottom: 3rem; font-size: 1.1rem; }
+  
+  /* Services */
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .service-card { background: white; padding: 2.5rem 2rem; border-radius: 15px; text-align: center; transition: all 0.3s; border: 2px solid #f0f0f0; }
+  .service-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); border-color: #1a237e; }
+  .service-card .icon { font-size: 3.5rem; margin-bottom: 1rem; }
+  .service-card h3 { color: #1a237e; margin-bottom: 1rem; font-size: 1.3rem; }
+  
+  /* Who We Serve */
+  .who-we-serve { background: #f8f9fa; }
+  .clients-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; }
+  .client-type { background: white; padding: 2rem 1rem; text-align: center; border-radius: 10px; transition: all 0.3s; }
+  .client-type:hover { background: #1a237e; color: white; transform: scale(1.05); }
+  .client-type .icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  .client-type h4 { font-size: 1rem; }
+  
+  /* About */
+  .about { background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; }
+  .about h2 { color: white; }
+  .about-content { max-width: 900px; margin: auto; text-align: center; font-size: 1.15rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2rem; margin-top: 3rem; }
+  .stat { text-align: center; }
+  .stat .number { font-size: 2.5rem; font-weight: bold; color: #ffc107; }
+  
+  /* Why Choose Us */
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+  .feature { padding: 1.5rem; }
+  .feature .check { color: #4caf50; font-size: 1.5rem; margin-right: 0.5rem; }
+  .feature h4 { color: #1a237e; margin-bottom: 0.5rem; font-size: 1.2rem; }
+  
+  /* Contact */
+  .contact { background: #f8f9fa; }
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem; }
+  .contact-item { background: white; padding: 2rem; text-align: center; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+  .contact-item .icon { font-size: 2.5rem; color: #1a237e; margin-bottom: 1rem; }
+  .contact-item h4 { color: #1a237e; margin-bottom: 0.5rem; }
+  
+  /* CTA */
+  .cta { background: linear-gradient(135deg, #ffc107, #ff9800); text-align: center; color: #1a237e; }
+  .cta h2 { color: #1a237e; }
+  .cta .btn { background: #1a237e; color: white; }
+  .cta .btn:hover { background: #0d47a1; }
+  
+  /* Footer */
+  footer { background: #0a0e27; color: white; text-align: center; padding: 2rem; }
+  footer p { margin: 0.5rem 0; }
+  
+  @media(max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .hero .tagline { font-size: 1.1rem; }
+    nav ul { gap: 1rem; font-size: 0.85rem; flex-wrap: wrap; justify-content: center; }
+    nav { flex-direction: column; gap: 1rem; }
+    section h2 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Christmade <span>Globaltech</span></div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#clients">Who We Serve</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Christmade Globaltech</h1>
+  <p class="tagline">Complete Digital Solutions for a Connected World</p>
+  <p>We build powerful websites, mobile apps, and complete online presence for businesses, churches, ministries, schools, and organizations worldwide.</p>
+  <a href="#contact" class="btn">Get Started Today</a>
+  <a href="#services" class="btn btn-outline">Our Services</a>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="section-subtitle">Comprehensive digital solutions tailored to your needs</p>
+    <div class="services">
+      <div class="service-card">
+        <div class="icon">🌐</div>
+        <h3>Professional Website Building</h3>
+        <p>Custom-designed, modern, and responsive websites for businesses, schools, supermarkets, government agencies, and corporate organizations.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">📱</div>
+        <h3>Mobile App Development</h3>
+        <p>Powerful, user-friendly mobile applications built for iOS and Android to expand your digital reach.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">⛪</div>
+        <h3>Church & Ministry Solutions</h3>
+        <p>Specialized digital platforms for churches, ministries, and pastors — from websites to live-streaming solutions.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🚀</div>
+        <h3>Complete Online Presence</h3>
+        <p>Full-scale digital transformation including branding, social media, SEO, and content strategy.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🎓</div>
+        <h3>School Management Systems</h3>
+        <p>Custom digital platforms for schools including student portals, e-learning, and administrative tools.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🏢</div>
+        <h3>Corporate Digital Solutions</h3>
+        <p>Enterprise-grade systems for corporate organizations to enhance productivity and online visibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="who-we-serve" id="clients">
+  <div class="container">
+    <h2>Who We Serve</h2>
+    <p class="section-subtitle">Trusted by diverse organizations across industries</p>
+    <div class="clients-grid">
+      <div class="client-type"><div class="icon">🏢</div><h4>Businesses</h4></div>
+      <div class="client-type"><div class="icon">⛪</div><h4>Churches</h4></div>
+      <div class="client-type"><div class="icon">✝️</div><h4>Ministries</h4></div>
+      <div class="client-type"><div class="icon">👨‍💼</div><h4>Pastors</h4></div>
+      <div class="client-type"><div class="icon">🎓</div><h4>Schools</h4></div>
+      <div class="client-type"><div class="icon">🛒</div><h4>Supermarkets</h4></div>
+      <div class="client-type"><div class="icon">🏛️</div><h4>Government</h4></div>
+      <div class="client-type"><div class="icon">🏭</div><h4>Corporate Orgs</h4></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2>About Christmade Globaltech</h2>
+    <div class="about-content">
+      <p>Christmade Globaltech is a premier digital solutions company committed to empowering organizations through cutting-edge technology. We build complete and very strong online presence for businesses, churches, pastors, organizations, and schools — transforming ideas into powerful digital realities.</p>
+      <p style="margin-top: 1.5rem;">Our mission is to bridge the digital gap and equip every organization — from small businesses to large corporations, from local churches to global ministries — with the tools they need to thrive online.</p>
+      
+      <div class="stats">
+        <div class="stat">
+          <div class="number">100%</div>
+          <p>Client Satisfaction</p>
+        </div>
+        <div class="stat">
+          <div class="number">24/7</div>
+          <p>Support Available</p>
+        </div>
+        <div class="stat">
+          <div class="number">∞</div>
+          <p>Possibilities</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Why Choose Us</h2>
+    <p class="section-subtitle">What sets Christmade Globaltech apart</p>
+    <div class="features">
+      <div class="feature">
+        <h4><span class="check">✓</span> Professional Quality</h4>
+        <p>Every project is crafted with premium quality and attention to detail.</p>
+      </div>
+      <div class="feature">
+        <h4><span class="check">✓</span> Custom Solutions</h4>
+        <p>Tailored specifically for your unique needs and goals.</p>
+      </div>
+      <div class="feature">
+        <h4><span class="check">✓</span> Strong Online Presence</h4>
+        <p>We don't just build — we make you visible and impactful.</p>
+      </div>
+      <div class="feature">
+        <h4><span class="check">✓</span> Faith-Based Understanding</h4>
+        <p>Deep understanding of ministry and church needs.</p>
+      </div>
+      <div class="feature">
+        <h4><span class="check">✓</span> Reliable Support</h4>
+        <p>Ongoing maintenance and support for all our clients.</p>
+      </div>
+      <div class="feature">
+        <h4><span class="check">✓</span> Modern Technology</h4>
+        <p>Using the latest tools and frameworks for best results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Get In Touch</h2>
+    <p class="section-subtitle">Ready to transform your digital presence? Let's talk!</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="icon">📧</div>
+        <h4>Email Us</h4>
+        <p>info@christmadeglobaltech.qd.je</p>
+      </div>
+      <div class="contact-item">
+        <div class="icon">📞</div>
+        <h4>Call Us</h4>
+        <p>+XXX-XXX-XXXX</p>
+      </div>
+      <div class="contact-item">
+        <div class="icon">📍</div>
+        <h4>Location</h4>
+        <p>Your Business Address</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Ready to Build Something Amazing?</h2>
+    <p style="font-size: 1.2rem; margin: 1rem 0 2rem;">Let Christmade Globaltech power your digital journey today.</p>
+    <a href="#contact" class="btn">Start Your Project</a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Christmade Globaltech</strong> — Complete Digital Solutions</p>
+  <p>&copy; 2025 Christmade Globaltech. All Rights Reserved.</p>
+  <p>Building the Future, One Project at a Time.</p>
+</footer>
+
+</body>
+</html>
